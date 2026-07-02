@@ -1,0 +1,50 @@
+==========================================================
+             TECHCORP SOLUTIONS PVT. LTD.
+         CONFIDENTIAL EMPLOYEE SECURITY REPORT
+==========================================================
+
+Document ID      : DOC-2026-001
+Classification   : Confidential
+Prepared By      : Human Resources Department
+Created On       : 02 July 2026
+
+----------------------------------------------------------
+EMPLOYEE DETAILS
+----------------------------------------------------------
+
+Employee ID      : EMP003
+Employee Name    : Arjun Kumar
+Department       : IT
+
+Email Address    : arjun.kumar@techcorp.com
+Phone Number     : 9012345678
+
+PAN Number       : LMNOP6789Q
+Aadhaar Number   : 345678901234
+
+Bank Account No. : 34567890123456
+IFSC Code        : ICIC0009876
+
+Credit Card No.  : 4000056655665556
+
+Password         : Arjun@IT1
+API Key          : sk_live_qwer9876abcd123
+
+----------------------------------------------------------
+CONFIDENTIAL BUSINESS INFORMATION
+----------------------------------------------------------
+
+Project Name     : AI Compliance Platform
+Access Level     : Internal Employees Only
+
+This document contains confidential employee information,
+identity details, financial information, internal credentials,
+and business-sensitive information.
+
+Unauthorized access, copying, sharing, or distribution of this
+document is strictly prohibited and may result in disciplinary
+or legal action.
+
+----------------------------------------------------------
+END OF DOCUMENT
+----------------------------------------------------------
